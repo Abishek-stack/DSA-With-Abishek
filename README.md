@@ -65,6 +65,7 @@ This repository will be updated regularly as I continue my DSA journey.
 | [1882-process-tasks-using-servers](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/1882-process-tasks-using-servers) |
 | [1929-concatenation-of-array](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/1929-concatenation-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2104-sum-of-subarray-ranges](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/2104-sum-of-subarray-ranges) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -331,6 +332,7 @@ This repository will be updated regularly as I continue my DSA journey.
 | [1021-remove-outermost-parentheses](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/1021-remove-outermost-parentheses) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/1441-build-an-array-with-stack-operations) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/2104-sum-of-subarray-ranges) |
 ## Number Theory
 |  |
 | ------- |
@@ -415,4 +417,8 @@ This repository will be updated regularly as I continue my DSA journey.
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
