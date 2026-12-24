@@ -113,6 +113,7 @@ This repository will be updated regularly as I continue my DSA journey.
 | [0013-roman-to-integer](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/0050-powx-n) |
 | [0204-count-primes](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/0204-count-primes) |
+| [0319-bulb-switcher](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/1406-stone-game-iii) |
@@ -421,4 +422,8 @@ This repository will be updated regularly as I continue my DSA journey.
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Abishek-stack/DSA-With-Abishek/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
